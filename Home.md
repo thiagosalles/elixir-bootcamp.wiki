@@ -1,1 +1,1 @@
-Welcome to the elixir-bootcamp wiki!
+Notas de estudo sobre os tópicos abordados durante as aulas do curso
