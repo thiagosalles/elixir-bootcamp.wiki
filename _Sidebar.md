@@ -2,4 +2,5 @@ Section 1: An Elixir Warmup
 
 > [1.5 - Generating a Project](https://github.com/thiagosalles/elixir-bootcamp/wiki/Section-1.5:-Generating-a-Project)<br />
 > [1.6 - Modules and Methods](https://github.com/thiagosalles/elixir-bootcamp/wiki/Section-1.6:-Modules-and-Methods)<br />
-> [1.7 - Lists and Strings](https://github.com/thiagosalles/elixir-bootcamp/wiki/Section-1.7:-Lists-and-Strings)
+> [1.7 - Lists and Strings](https://github.com/thiagosalles/elixir-bootcamp/wiki/Section-1.7:-Lists-and-Strings)<br />
+> [1.8 - Method Arguments](https://github.com/thiagosalles/elixir-bootcamp/wiki/Section-1.8:-Method-Arguments)
