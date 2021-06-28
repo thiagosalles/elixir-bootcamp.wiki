@@ -1,1 +1,1 @@
-Notas de estudo sobre os tópicos abordados durante as aulas do curso
+Study notes of the course The Complete Elixir and Phoenix Bootcamp on Udemy
