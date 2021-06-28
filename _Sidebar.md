@@ -1,3 +1,4 @@
 Section 1: An Elixir Warmup
 
 > [1.5 - Generating a Project](https://github.com/thiagosalles/elixir-bootcamp/wiki/Section-1.5---Generating-a-Project)
+> [1.6 - Modules and Methods](https://github.com/thiagosalles/elixir-bootcamp/wiki/Section-1.6---Elixir-Modules-and-Methods)
