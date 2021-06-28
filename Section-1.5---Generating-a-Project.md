@@ -1,4 +1,4 @@
 To create a new project:
 ```
-mix create <project_name
+mix new <project_name>
 ```
