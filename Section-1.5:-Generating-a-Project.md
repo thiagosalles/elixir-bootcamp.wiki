@@ -21,10 +21,10 @@ iex -S mix
 
 After creating a new iex session with the previous command, it's possible to call defined functions. For example:
 ```
-> KV.hello()
+iex> KV.hello()
 ```
 
 To load updated code without the need to create a new iex session, use the following command:
 ```
-> recompile
+iex> recompile
 ```
