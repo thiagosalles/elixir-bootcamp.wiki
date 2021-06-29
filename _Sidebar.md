@@ -4,4 +4,5 @@ Section 1: An Elixir Warmup
 > [1.6 - Modules and Methods](https://github.com/thiagosalles/elixir-bootcamp/wiki/Section-1.6:-Modules-and-Methods)<br />
 > [1.7 - Lists and Strings](https://github.com/thiagosalles/elixir-bootcamp/wiki/Section-1.7:-Lists-and-Strings)<br />
 > [1.8 - Method Arguments](https://github.com/thiagosalles/elixir-bootcamp/wiki/Section-1.8:-Method-Arguments)<br />
-> [1.11 - Immutability](https://github.com/thiagosalles/elixir-bootcamp/wiki/Section-1.11:-Immutability-in-Elixir)
+> [1.11 - Immutability](https://github.com/thiagosalles/elixir-bootcamp/wiki/Section-1.11:-Immutability-in-Elixir)<br />
+> [1.13 - Comprehensions Over Lists](https://github.com/thiagosalles/elixir-bootcamp/wiki/Section-1.13:-Comprehensions-Over-Lists)
