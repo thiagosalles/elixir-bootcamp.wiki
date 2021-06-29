@@ -1,0 +1,1 @@
+Every single modification method in Elixir, everything that changes the data structure, returns a new data structure. It never updates the data in place.
