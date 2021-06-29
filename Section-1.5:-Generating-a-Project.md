@@ -21,7 +21,7 @@ iex -S mix
 
 After creating a new iex session with the previous command, it's possible to call defined functions. For example:
 ```
-> Cards.hello()
+> KV.hello()
 ```
 
 To load updated code without the need to create a new iex session, use the following command:
