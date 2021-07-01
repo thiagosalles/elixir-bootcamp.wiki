@@ -34,3 +34,5 @@ iex> b
 I like to think that Elixir will compare if both sides have exactly the same structure and values, and if there are variables on the left side, it will try to find which values those variables need to have so the equation is valid. If possible to find those values, the variables will be assigned with them, otherwise a MatchError is raised.
 
 The same works for the parameters of a function. It's like the definition is what comes to the left side of the equation and the received values on a call are on the right side
+
+_"Pattern Matching is Elixir's replacement for variable assignment"_ - Stephen Grider
