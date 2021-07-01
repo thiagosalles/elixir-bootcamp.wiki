@@ -1,8 +1,12 @@
 Section 1: An Elixir Warmup
 
-> [1.5 - Generating a Project](https://github.com/thiagosalles/elixir-bootcamp/wiki/Section-1.5:-Generating-a-Project)<br />
-> [1.6 - Modules and Methods](https://github.com/thiagosalles/elixir-bootcamp/wiki/Section-1.6:-Modules-and-Methods)<br />
-> [1.7 - Lists and Strings](https://github.com/thiagosalles/elixir-bootcamp/wiki/Section-1.7:-Lists-and-Strings)<br />
-> [1.8 - Method Arguments](https://github.com/thiagosalles/elixir-bootcamp/wiki/Section-1.8:-Method-Arguments)<br />
-> [1.11 - Immutability](https://github.com/thiagosalles/elixir-bootcamp/wiki/Section-1.11:-Immutability-in-Elixir)<br />
-> [1.13 - Comprehensions Over Lists](https://github.com/thiagosalles/elixir-bootcamp/wiki/Section-1.13:-Comprehensions-Over-Lists)
+> [5 - Generating a Project](https://github.com/thiagosalles/elixir-bootcamp/wiki/Section-1.5:-Generating-a-Project)<br />
+> [6 - Modules and Methods](https://github.com/thiagosalles/elixir-bootcamp/wiki/Section-1.6:-Modules-and-Methods)<br />
+> [7 - Lists and Strings](https://github.com/thiagosalles/elixir-bootcamp/wiki/Section-1.7:-Lists-and-Strings)<br />
+> [8 - Method Arguments](https://github.com/thiagosalles/elixir-bootcamp/wiki/Section-1.8:-Method-Arguments)<br />
+> [11 - Immutability](https://github.com/thiagosalles/elixir-bootcamp/wiki/Section-1.11:-Immutability-in-Elixir)<br />
+> [13 - Comprehensions Over Lists](https://github.com/thiagosalles/elixir-bootcamp/wiki/Section-1.13:-Comprehensions-Over-Lists)
+
+Section 2: Elixir's Amazing Pattern Matching
+
+> [17 - Pattern Matching](https://github.com/thiagosalles/elixir-bootcamp/wiki/Section-2-Lesson-17:-Pattern-Matching)
