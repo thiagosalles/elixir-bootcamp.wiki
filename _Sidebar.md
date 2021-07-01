@@ -10,4 +10,5 @@ Section 1: An Elixir Warmup
 Section 2: Pattern Matching
 
 > [17 - Overview](https://github.com/thiagosalles/elixir-bootcamp/wiki/Section-2-Lesson-17:-Pattern-Matching)<br />
-> [18 - Relationship with Erlang](https://github.com/thiagosalles/elixir-bootcamp/wiki/Section-2-Lesson-18:-Relationship-with-Erlang)
+> [18 - Relationship with Erlang](https://github.com/thiagosalles/elixir-bootcamp/wiki/Section-2-Lesson-18:-Relationship-with-Erlang)<br />
+> [23 - The Pipe Operator](https://github.com/thiagosalles/elixir-bootcamp/wiki/Section-2-Lesson-23:-The-Pipe-Operator)
