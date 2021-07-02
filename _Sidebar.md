@@ -13,3 +13,7 @@ Section 2: Pattern Matching
 > [18 - Relationship with Erlang](https://github.com/thiagosalles/elixir-bootcamp/wiki/Section-2-Lesson-18:-Relationship-with-Erlang)<br />
 > [23 - The Pipe Operator](https://github.com/thiagosalles/elixir-bootcamp/wiki/Section-2-Lesson-23:-The-Pipe-Operator)<br />
 > [24 - Installing Dependencies](https://github.com/thiagosalles/elixir-bootcamp/wiki/Section-2-Lesson-24:-Installing-Dependencies)
+
+Section 3: Testing and Documentation
+
+> [26 - Documentation](https://github.com/thiagosalles/elixir-bootcamp/wiki/Section-3-Lesson-26:-Writing-and-Generating-Documentation)
