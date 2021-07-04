@@ -19,3 +19,7 @@ Section 3: Testing and Documentation
 > [26 - Documentation](https://github.com/thiagosalles/elixir-bootcamp/wiki/Section-3-Lesson-26:-Writing-and-Generating-Documentation)<br />
 > [29 - Doctests](https://github.com/thiagosalles/elixir-bootcamp/wiki/Section-3-Lesson-29:-Effective-Doctests)<br />
 > [30 - Test cases](https://github.com/thiagosalles/elixir-bootcamp/wiki/Section-3-Lesson-30:-Test-Cases)
+
+Section 4: A Few Side Topics
+
+> [32 - Maps](https://github.com/thiagosalles/elixir-bootcamp/wiki/Section-4-Lesson-31:-Maps)
