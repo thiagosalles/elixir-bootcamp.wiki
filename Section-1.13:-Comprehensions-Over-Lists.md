@@ -32,3 +32,8 @@ for suit <- suits, value <- values do
     "#{value} of #{suit}"
 end
 ```
+
+Or:
+```elixir
+for suit <- suits, value <- values, do: "#{value} of #{suit}"
+```
