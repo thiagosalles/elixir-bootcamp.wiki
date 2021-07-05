@@ -22,4 +22,5 @@ Section 3: Testing and Documentation
 
 Section 4: A Few Side Topics
 
-> [32 - Maps](https://github.com/thiagosalles/elixir-bootcamp/wiki/Section-4-Lesson-31:-Maps)
+> [32 - Maps](https://github.com/thiagosalles/elixir-bootcamp/wiki/Section-4-Lesson-31:-Maps)<br />
+> [34 - Keyword Lists](https://github.com/thiagosalles/elixir-bootcamp/wiki/Section-4-Lesson-34:-Keyword-Lists)
